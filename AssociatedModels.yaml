@@ -1,0 +1,13 @@
+modelsToAssociate:
+  - Name: "Compliance Chatbot - Orchestrator"
+    Model_ID: "544e326f-cecb-4807-b8d9-5030a10d1f57"
+    Association_Role: "MODEL_IMPLEMENTATION"
+    Association_Type: "STORED_MODEL_ASSOCIATION"
+  - Name: "Llama2 7B Foundation Model"
+    Model_ID: "e8a7a00b-63dc-43f7-a3e4-17b2976d9c06"
+    Association_Role: "MODEL_IMPLEMENTATION"
+    Association_Type: "STORED_MODEL_ASSOCIATION"
+  - Name: "Profanity Guardrails"
+    Model_ID: "3ff3eef3-6c45-406d-a45b-515dbe533c96"
+    Association_Role: "MODEL_IMPLEMENTATION"
+    Association_Type: "STORED_MODEL_ASSOCIATION"

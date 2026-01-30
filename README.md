@@ -1,1 +1,2 @@
-# lab3_llm_ensemble
+# lab_llm_ensemble
+LLM Ensemble Model
